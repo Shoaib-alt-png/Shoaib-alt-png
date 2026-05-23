@@ -5,9 +5,14 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=shoaib-alt-png" alt="shoaib-alt-png" /></a> </p>
 
-- 🌱 I’m currently learning **Django**
+🌱 I’m currently learning AI Engineering, FastAPI and Chatbot Development
 
-- 💬 Ask me about **frontend and backend**
+💬 Ask me about Python, FastAPI, REST APIs, MySQL and Backend Development
+
+🤖 Currently building AI Chatbot Projects
+
+
+
 
 - 📫 How to reach me **shoaibalik727@gmail.com**
 
@@ -23,4 +28,22 @@
 <p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shoaib-alt-png&show_icons=true&locale=en&layout=compact" alt="shoaib-alt-png" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shoaib-alt-png&show_icons=true&locale=en" alt="shoaib-alt-png" /></p>
+🤖 Currently building AI Chatbot Projects
+🤖 Currently building AI Chatbot Projects
 
+# 💻 Tech Stack
+
+## 🌐 Web Development
+- Python
+- FastAPI
+- REST APIs
+- HTML5
+- CSS3
+- MySQL
+- JSON
+
+## 🤖 AI Engineering Journey
+- Artificial Intelligence
+- Chatbot Development
+- Machine Learning Basics
+- NLP Learning
